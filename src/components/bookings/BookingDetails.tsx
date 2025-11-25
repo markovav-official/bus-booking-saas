@@ -148,6 +148,7 @@ export function BookingDetails({ booking, onShowQR, onCancel, onBack }: BookingD
         isOpen={showCancelModal}
         onClose={() => setShowCancelModal(false)}
         title="Cancel Booking"
+        hideClose
       >
         <div className="space-y-4">
           <div className="flex items-start gap-3 bg-yellow-50 border border-yellow-200 rounded-lg p-4">
@@ -159,11 +160,11 @@ export function BookingDetails({ booking, onShowQR, onCancel, onBack }: BookingD
           </div>
 
           <div className="flex gap-3">
-            <Button variant="secondary" fullWidth onClick={() => setShowCancelModal(false)}>
-              Keep Booking
-            </Button>
             <Button variant="danger" fullWidth onClick={handleCancelConfirm}>
               Cancel Booking
+            </Button>
+            <Button variant="secondary" fullWidth onClick={() => setShowCancelModal(false)}>
+              Keep Booking
             </Button>
           </div>
         </div>

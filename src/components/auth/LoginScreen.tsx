@@ -60,9 +60,10 @@ export function LoginScreen({ onLogin, onRegister }: LoginScreenProps) {
             </button>
           </div>
 
-          <Button type="submit" variant="primary" fullWidth size="lg">
+          <button type="submit" variant="primary" fullWidth size="lg"
+          className="w-full bg-white/10 backdrop-blur-sm border border-white/20 rounded-xl p-4 flex items-center gap-3 transition-all active:scale-[0.98] justify-center text-white hover:bg-white/20">
             Login
-          </Button>
+          </button>
 
           <Button type="button" variant="secondary" fullWidth size="lg" onClick={onRegister}>
             Create Account

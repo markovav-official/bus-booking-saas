@@ -120,16 +120,19 @@ export function SearchScreen({ onSearch }: SearchScreenProps) {
           </button>
         </div>
 
-        <Button
+        <button
           variant="primary"
           fullWidth
           size="lg"
           onClick={handleSearch}
           disabled={!canSearch}
+          className={`w-full bg-white/10 backdrop-blur-sm border border-white/20 rounded-xl p-4 flex items-center gap-3 transition-all active:scale-[0.98] justify-center text-white ${
+            bothCitiesSelected && canSearch ? 'hover:bg-white/20' : 'opacity-50 cursor-not-allowed'
+          }`}
         >
           <Search size={20} />
           Search Buses
-        </Button>
+        </button>
       </div>
 
       <div className="px-6 mt-8">
